@@ -1,3 +1,7 @@
+# E-mail para os SÓCIOS — dezembro/2026
+
+(a versão para a contabilidade é o arquivo email_contabilidade_dez2026.md)
+
 **Assunto:** Fotovolt Curral Novo SPE — posição consolidada até novembro/2026 (planilha anexa)
 
 **Anexo:** Fotovolt Curral Novo — Consolidado — base até nov2026.xlsx
@@ -25,7 +29,7 @@ O ativo está performando. A ressalva não é de rentabilidade, é de caixa.
 
 ---
 
-**Para os sócios — três pontos que precisam de decisão**
+**Quatro pontos que precisam de decisão dos sócios**
 
 **1. O caixa está em R$ 1.135,94, menos de um mês de custo fixo.**
 
@@ -60,31 +64,6 @@ cobre e por quanto tempo.
 Os quatro têm 25% e aportaram R$ 90.000,00 cada, mas o acumulado distribuído é diferente:
 de R$ 54.183,04 a R$ 57.898,91, uma diferença de R$ 3.715,87 entre o maior e o menor.
 A aba `Retorno_Socios` traz a conta corrente pronta para o acerto.
-
----
-
-**Para a contabilidade**
-
-Três pontos de classificação referentes ao período:
-
-1. **SOLCARE RETROFIT SOLAR — R$ 600,00 em 23/10 e R$ 600,00 em 23/11.** Manutenção da usina
-   (O&M). É o primeiro gasto dessa natureza no histórico da empresa e aparenta ser recorrente.
-   Favor orientar sobre a melhor classificação e sobre eventual ativação de parte do valor.
-
-2. **SPE POÇÕES LOCAÇÃO DE EQUIPAMENTOS — R$ 1.000,00 em 22/09 e R$ 1.930,52 em 27/10.**
-   São **estorno de imposto** pago pela empresa errada, não receita. Estamos tratando como
-   redução da despesa tributária. Favor confirmar o tratamento e, se possível, nos enviar a
-   memória de cálculo indicando qual DARF foi estornado, para anexarmos ao lançamento.
-
-3. **Distribuição de lucros de novembro: R$ 7.400,00**, sendo R$ 1.850,00 para cada um dos
-   quatro sócios, em 19/11.
-
-DARF pagos em novembro: R$ 31,05 e R$ 143,29. No acumulado do histórico, R$ 31.443,22 de DARF
-pagos contra R$ 2.930,52 de estornos recebidos, resultando em R$ 28.512,70 de imposto
-efetivamente suportado pela empresa.
-
-Permanece em aberto a renovação do contrato de prestação de serviços contábeis, cuja vigência
-original encerrou em 31/05/2024.
 
 ---
 
