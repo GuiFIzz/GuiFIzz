@@ -36,7 +36,7 @@ def hrow(ws,r,cols,w=None):
 # ================= EXTRATO =================
 ws=wb.create_sheet("Extrato"); head(ws,"Extrato bancário consolidado da SPE",
   "Banco Inter, conta 29965026-0. Histórico até set/26 do workbook anterior + out/26 extraído do PDF. Fonte de tudo que é dinheiro.")
-hrow(ws,4,["Data","Descrição","Categoria","Valor","Saldo acumulado"],[12,56,32,15,17])
+hrow(ws,4,["Data","Descrição","Categoria","Valor","Saldo acumulado","Saldo informado pelo banco"],[12,56,32,15,17,22])
 r=5; first_e=r
 for l in L:
     ws.cell(r,1,datetime.date.fromisoformat(l["data"])).number_format=DT
@@ -45,6 +45,9 @@ for l in L:
     ws.cell(r,3,l["cat"]).font=N
     x=ws.cell(r,4,l["valor"]); x.font=N; x.number_format=R2
     x=ws.cell(r,5,f"=D{r}" if r==first_e else f"=E{r-1}+D{r}"); x.font=N; x.number_format=R2
+    if l.get("saldo_banco") is not None:
+        x=ws.cell(r,6,l["saldo_banco"]); x.font=AZ; x.number_format=R2
+        if l["saldo_banco"]<0: x.fill=ALERT
     r+=1
 last_e=r-1
 ws.cell(r,3,"SALDO FINAL").font=NB

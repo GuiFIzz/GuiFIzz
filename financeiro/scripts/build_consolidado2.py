@@ -43,10 +43,11 @@ d0=f'DATE({u12[0][:4]},{int(u12[0][5:])},1)'
 # ================= CAIXA E SUSTENTACAO =================
 wb.remove(wb["Caixa_Sustentacao"]) if "Caixa_Sustentacao" in wb.sheetnames else None
 ws=wb.create_sheet("Caixa_Sustentacao"); head(ws,"Caixa e sustentação",
-  "A empresa distribui até quase zerar o caixa e depois pede aporte aos sócios. Esta aba dimensiona isso.")
+  f"Posição em {max(l[chr(34)+chr(34)] if False else l['data'] for l in L)}. A empresa distribui até quase zerar o caixa e depois pede aporte aos sócios.")
 for c,w in [("A",46),("B",18),("C",64)]: ws.column_dimensions[c].width=w
 r=4
-r=lin(ws,r,"Saldo em caixa (31/10/2026)",f"={E}$E${last_e}",R2,KPI,WARN,"Último saldo do extrato.")
+ULT=max(l["data"] for l in L)
+r=lin(ws,r,f"Saldo em caixa ({ULT[8:10]}/{ULT[5:7]}/{ULT[:4]})",f"={E}$E${last_e}",R2,KPI,WARN,"Último saldo do extrato.")
 r=lin(ws,r,"Receita média mensal (últimos 12 meses)",
       f'=SUMIFS({FE},{FC},"Receita Energia",{FD},">="&{d0})/12',R2,N,None,"Repasse da Bro que entrou na conta.")
 CUSTO=r
@@ -62,6 +63,20 @@ r=lin(ws,r,"Distribuição média mensal (últimos 12 meses)",
 FOLEGO=r
 r=lin(ws,r,"Fôlego de caixa (meses de custo fixo)",f"=IFERROR(B4/B{CUSTO},0)",'0.0" meses"',VM,ALERT,
       "Quantos meses a empresa paga as contas sem receber nada.")
+r+=1
+ws.cell(r,1,"Controle de conta descoberta — saldo informado pelo próprio banco").font=SUB; r+=1
+r=lin(ws,r,"Menor saldo por transação informado pelo banco",
+      f'=MIN({E}$F$5:$F${last_e})',R2,VM,ALERT,
+      "Coluna F da aba Extrato. Abaixo de zero significa que a conta ficou descoberta.")
+r=lin(ws,r,"Quantas transações deixaram a conta negativa",
+      f'=COUNTIF({E}$F$5:$F${last_e},"<0")','0',VM,ALERT,
+      "Disponível a partir dos extratos em PDF do Inter.")
+r=lin(ws,r,"Distribuição de novembro/2026",7400.00,R2,AZ,None,
+      "Quatro PIX de R$ 1.850,00 pagos em 19/11.")
+r=lin(ws,r,"Receita que entrou em novembro/2026",4546.09,R2,AZ,None,
+      "Repasse da Bro referente a outubro, recebido no mesmo dia 19/11.")
+r=lin(ws,r,"Quanto a distribuição excedeu a receita do mês",f"=B{r-2}-B{r-1}",R2,VM,ALERT,
+      "Saiu mais do que entrou. A diferença veio do caixa acumulado.")
 r+=1
 ws.cell(r,1,"Imposto bruto contra imposto líquido").font=SUB; r+=1
 r=lin(ws,r,"DARF pago (todo o histórico)",f'=-SUMIFS({FE},{FC},"Impostos (DARF)")',R2,N,None,
@@ -86,9 +101,13 @@ r=lin(ws,r,"Falta para atingir o caixa mínimo",f"=MAX(0,B{RESERVA}-B4)",R2,VM,A
       "Reter este valor da próxima distribuição resolve.")
 r+=1
 ws.cell(r,1,"Leitura").font=SUB; r+=1
-for t in ["Em outubro não houve distribuição aos sócios e o caixa subiu de R$ 2.373,72 para R$ 5.157,60.",
-          "Foi a decisão certa: o mês teve R$ 2.929,89 de DARF (IRPJ e CSLL trimestrais) contra R$ 4.776,66 de receita.",
-          "A regra prática: só distribuir o que sobra depois de recompor o caixa mínimo e a provisão de inversor."]:
+for t in ["Em outubro não houve distribuição e o caixa subiu de R$ 2.373,72 para R$ 5.157,60. Foi a decisão certa.",
+          "Em novembro a disciplina se perdeu: R$ 7.400,00 distribuídos contra R$ 4.546,09 recebidos.",
+          "Os quatro PIX saíram ANTES de o repasse da Bro cair, no mesmo dia 19/11, e a conta ficou descoberta em R$ 2.242,40.",
+          "O caixa caiu de R$ 5.157,60 para R$ 1.135,94 — menos de um mês de custo fixo.",
+          "A SOLCARE cobrou R$ 600,00 em outubro e de novo em novembro: deixou de ser reparo pontual e virou custo mensal.",
+          "A regra prática: distribuir só o que sobra depois de recompor o caixa mínimo e a provisão de inversor,",
+          "e nunca antes de o repasse do mês ter entrado na conta."]:
     ws.cell(r,1,"• "+t).font=N; r+=1
 
 # ================= ATIVO E REPOSICAO =================

@@ -2377,6 +2377,7 @@
   "desc": "Pagamento de Titulo: \"COLETIVA ORGANIZACAO CONTABIL E CONSULTORIA LTDA",
   "cat": "Contabilidade",
   "valor": -393.41,
+  "saldo_banco": 6756.97,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2384,6 +2385,7 @@
   "desc": "Pix recebido: \"Cp :13203354-CONSORCIO BRO ENERGY",
   "cat": "Receita Energia",
   "valor": 4776.66,
+  "saldo_banco": 7150.38,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2391,6 +2393,7 @@
   "desc": "DARF NUMERADO",
   "cat": "Impostos (DARF)",
   "valor": -62.11,
+  "saldo_banco": 6694.86,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2398,6 +2401,7 @@
   "desc": "DARF NUMERADO",
   "cat": "Impostos (DARF)",
   "valor": -286.67,
+  "saldo_banco": 6408.19,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2405,6 +2409,7 @@
   "desc": "Pagamento de Titulo: \"SOLCARE RETROFIT SOLAR LTDA",
   "cat": "O&M / Manutenção",
   "valor": -600.0,
+  "saldo_banco": 5808.19,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2412,6 +2417,7 @@
   "desc": "Pix recebido: \"Cp :01644264-SPE POCOES LOCACAO DE EQUIPAMENTOS LTDA",
   "cat": "Estorno de Imposto (SPE Poções)",
   "valor": 1930.52,
+  "saldo_banco": 7738.71,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2419,6 +2425,7 @@
   "desc": "DARF NUMERADO",
   "cat": "Impostos (DARF)",
   "valor": -218.48,
+  "saldo_banco": 7520.23,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2426,6 +2433,7 @@
   "desc": "DARF NUMERADO",
   "cat": "Impostos (DARF)",
   "valor": -47.32,
+  "saldo_banco": 7472.91,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2433,6 +2441,7 @@
   "desc": "DARF NUMERADO",
   "cat": "Impostos (DARF)",
   "valor": -1447.07,
+  "saldo_banco": 6025.84,
   "fonte": "2026_10_Inter.pdf"
  },
  {
@@ -2440,6 +2449,79 @@
   "desc": "DARF NUMERADO",
   "cat": "Impostos (DARF)",
   "valor": -868.24,
+  "saldo_banco": 5157.6,
   "fonte": "2026_10_Inter.pdf"
+ },
+ {
+  "data": "2026-11-19",
+  "desc": "Pix enviado: \"Cp :02038232-Guilherme Filizzola Cury",
+  "cat": "Dist. Sócio - Guilherme",
+  "valor": -1850.0,
+  "saldo_banco": 1457.6,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-19",
+  "desc": "Pix enviado: \"Cp :60701190-Lucas Bauer Filizzola",
+  "cat": "Dist. Sócio - Lucas",
+  "valor": -1850.0,
+  "saldo_banco": -2242.4,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-19",
+  "desc": "Pix enviado: \"Cp :60701190-Ricardo Vasconcelos Novais",
+  "cat": "Dist. Sócio - Ricardo",
+  "valor": -1850.0,
+  "saldo_banco": -392.4,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-19",
+  "desc": "Pix enviado: \"Cp :90400888-Luiz Felipe Coelho Filizzola",
+  "cat": "Dist. Sócio - Luiz Felipe",
+  "valor": -1850.0,
+  "saldo_banco": 3307.6,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-19",
+  "desc": "Pix recebido: \"Cp :13203354-CONSORCIO BRO ENERGY",
+  "cat": "Receita Energia",
+  "valor": 4546.09,
+  "saldo_banco": 2303.69,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-23",
+  "desc": "Pagamento de Titulo: \"COLETIVA ORGANIZACAO CONTABIL E CONSULTORIA LTDA",
+  "cat": "Contabilidade",
+  "valor": -393.41,
+  "saldo_banco": 1910.28,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-23",
+  "desc": "Pagamento de Titulo: \"SOLCARE RETROFIT SOLAR LTDA",
+  "cat": "O&M / Manutenção",
+  "valor": -600.0,
+  "saldo_banco": 1310.28,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-25",
+  "desc": "DARF NUMERADO",
+  "cat": "Impostos (DARF)",
+  "valor": -31.05,
+  "saldo_banco": 1279.23,
+  "fonte": "2026_11_Inter.pdf"
+ },
+ {
+  "data": "2026-11-25",
+  "desc": "DARF NUMERADO",
+  "cat": "Impostos (DARF)",
+  "valor": -143.29,
+  "saldo_banco": 1135.94,
+  "fonte": "2026_11_Inter.pdf"
  }
 ]

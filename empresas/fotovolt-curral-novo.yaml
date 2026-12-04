@@ -1,5 +1,5 @@
 # FICHA-MESTRE DE SPE — modelo piloto (Grupo GuiFizz / LF)
-# Status: v0.7 — campos marcados PENDENTE dependem de resposta do sócio ou de documento ainda não enviado.
+# Status: v0.8 — campos marcados PENDENTE dependem de resposta do sócio ou de documento ainda não enviado.
 # Fonte de cada campo é obrigatória: nenhum número entra aqui sem documento que o sustente.
 
 identificacao:
@@ -218,6 +218,13 @@ alertas_abertos:
   - A30: Primeiro gasto de O&M do histórico: R$ 600,00 à SOLCARE RETROFIT SOLAR em out/26,
          o reparo do inversor. Saiu do caixa corrente, sem provisão
   - A31: Honorário contábil subiu de R$ 300,00 para R$ 393,41 (reajuste pelo salário mínimo)
+  - A32: NOV/26 — conta ficou DESCOBERTA em R$ 2.242,40. Os quatro PIX de distribuição
+         (R$ 1.850,00 cada) saíram em 19/11 antes do repasse da Bro cair no mesmo dia.
+         Prova: coluna de saldo por transação do próprio extrato do Inter
+  - A33: NOV/26 — distribuiu R$ 7.400,00 contra receita de R$ 4.546,09. Caixa caiu de
+         R$ 5.157,60 para R$ 1.135,94: menos de um mês de custo fixo
+  - A34: SOLCARE RETROFIT SOLAR cobrou R$ 600,00 em out E em nov/26. Virou custo mensal
+         recorrente, não é mais reparo pontual. Confirmar o que o contrato cobre
   - A15: RESOLVIDO — contrato GD074 analisado. Novos achados abaixo.
   - A16: O GD074 está em nome de AGRO PASTORIL DOS POCOES, não da SPE nem da LF.
          Três CNPJs ocupam os três papéis do mesmo negócio

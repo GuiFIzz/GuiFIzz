@@ -46,13 +46,18 @@ def do_pdf(p):
         m=re.match(r"^(\d{1,2}) de (\w+) de (\d{4})",s)
         if m:
             dia=datetime.date(int(m.group(3)),MES[m.group(2).lower()],int(m.group(1))); continue
-        mv=re.search(r"(-?R\$\s*[\d.]+,\d{2})\s+R\$\s*[\d.]+,\d{2}\s*$",s)
+        # o saldo por transação pode vir NEGATIVO (conta descoberta): aceitar o sinal
+        mv=re.search(r"(-?R\$\s*[\d.]+,\d{2})\s+-?R\$\s*[\d.]+,\d{2}\s*$",s)
         if not (mv and dia): continue
         bruto=mv.group(1)
         val=float(bruto.replace("R$","").replace(".","").replace(",",".").replace(" ",""))
+        # o saldo por transação é a prova do banco: é ele que revela conta descoberta
+        msal=re.search(r"(-?R\$\s*[\d.]+,\d{2})\s*$",s)
+        sal=float(msal.group(1).replace("R$","").replace(".","").replace(",",".").replace(" ","")) if msal else None
         desc=s[:mv.start()].strip().strip('"')
         out.append({"data":dia.strftime("%Y-%m-%d"),"desc":desc,
-                    "cat":categoriza(desc,val),"valor":round(val,2),"fonte":os.path.basename(p)})
+                    "cat":categoriza(desc,val),"valor":round(val,2),
+                    "saldo_banco":sal,"fonte":os.path.basename(p)})
     return out
 
 linhas=do_xlsx()
