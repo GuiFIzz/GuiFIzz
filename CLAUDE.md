@@ -80,7 +80,14 @@ Se o LEIA-ME da pasta estiver desatualizado quanto à base de dados, atualizar t
   **estão corretas e acordadas** — confirmado pelo sócio. Não questionar.
 - FOTOVOLT CURRAL NOVO SPE é a dona do ativo; LF AGROPASTORIL recebe o repasse.
   Não misturar com Agropastoril dos Poções. Ver `empresas/Fotovolt_Curral_Novo/`.
-- Contato na comercializadora: **Luana, da Bro Energy**.
+- Contatos na comercializadora: **Luana** e **André (andre@broenergy.com.br)**, da Bro Energy.
+  O domínio é `broenergy.com.br`, com um "e" só.
+- **Nunca mandar a planilha consolidada para a Bro.** Ela tem extrato bancário, PIX nominais aos
+  sócios, retorno individual, caixa e estornos de imposto — e a Bro é a contraparte comercial.
+  Para eles existe `financeiro/Fotovolt_Curral_Novo_Energia_para_Bro.xlsx`, gerada por
+  `financeiro/scripts/build_energia_bro.py`, só com energia, faturamento por instalação e
+  inadimplência. A planilha operacional também não serve: tem Perguntas_Bro e Plano_de_Acao,
+  que são estratégia de negociação.
 - Entradas vindas da **SPE POÇÕES LOCAÇÃO DE EQUIPAMENTOS** são **estorno de imposto pago pela
   empresa errada** (mesmo diretor nas duas), não receita. Classificar sempre como redução de
   imposto na categoria `Estorno de Imposto (SPE Poções)`.
