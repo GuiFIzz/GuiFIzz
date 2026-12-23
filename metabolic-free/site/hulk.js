@@ -13,7 +13,7 @@
         <button id="hulkClose" type="button" aria-label="Close chat">×</button>
       </div>
       <div id="hulkMsgs"></div>
-      <p class="hulkNote">AI assistant, not medical advice. For anything clinical, <a href="lab.html">GFC Lab</a> has you covered.</p>
+      <p class="hulkNote">AI assistant, not medical advice. For anything clinical, <a href="lab.html">GFC Wellness</a> has you covered.</p>
       <form id="hulkForm">
         <textarea id="hulkInput" rows="1" maxlength="600" placeholder="Ask about pricing, the program, Lumen..." required></textarea>
         <button id="hulkSend" type="submit">Send</button>
@@ -43,7 +43,7 @@
     btn.setAttribute("aria-expanded", String(isOpen));
     if (isOpen && !opened) {
       opened = true;
-      addBubble("bot", "Hey, I'm Hulk — the GFC Xtreme AI. Ask me anything about the Metabolic Flex program: pricing, what's included, Lumen, GFC Lab, how it works. I'll answer what I can and point you to a real call for anything that needs a human.");
+      addBubble("bot", "Hey, I'm Hulk — the GFC Xtreme AI. Ask me anything about the Metabolic Flex program: pricing, what's included, Lumen, GFC Wellness, how it works. I'll answer what I can and point you to a real call for anything that needs a human.");
       input.focus();
     }
   };

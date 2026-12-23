@@ -8,8 +8,29 @@ window.MF_CONFIG = {
   LEAD_ENDPOINT: "/api/lead", // Cloudflare Pages Function → Systeme.io (functions/api/lead.js)
   GUIDE_LEAD_ENDPOINT: "/api/guide-lead", // Gated-content lead capture (functions/api/guide-lead.js)
   HULK_ENDPOINT: "/api/hulk", // Hulk AI chat widget (functions/api/hulk.js)
-  ALTROHEALTH_URL: "https://altroapp.com/gfcxtremefit", // GFC Lab: Altrohealth storefront/intake link
-  ALTROHEALTH_EMBED: false,  // altroapp.com blocks iframe embedding (confirmed "refused to connect") — opens in a new tab instead
+  ALTROHEALTH_URL: "https://altroapp.com/gfcxtremefit", // GFC Wellness: Altrohealth storefront/intake link
+  ALTROHEALTH_EMBED: false,
+  // Deep links into the Altro Health storefront, one per card on the Treatments page.
+  // PASTE THE URLs HERE AND NOWHERE ELSE. A card shows its link only when the URL is
+  // filled in, so a blank entry is safe: the card simply renders without a link rather
+  // than pointing at a dead page.
+  //
+  // To get each one: open it from your Altro Health dashboard and copy the address bar.
+  ALTROHEALTH_QUIZ: "https://www.altroapp.com/gfcxtremefit/start", // what the main CTA opens:
+                             // the assessment behind "See what I qualify for".
+  ALTROHEALTH_LINKS: {
+    // Per-category pages on Altro Health. Note these cannot be checked by fetching them:
+    // the storefront is a single-page app that answers 200 to any /c/<slug>, real or not,
+    // then resolves the category in the browser. A typo here fails silently as an empty
+    // category page, so change a slug only by copying it from the Altro dashboard.
+    glp1:     "https://www.altroapp.com/gfcxtremefit/c/weight-loss-body-composition",
+    peptides: "https://www.altroapp.com/gfcxtremefit/c/peptide-therapy",
+    hormones: "https://www.altroapp.com/gfcxtremefit/c/longevity-immunity",      // see the note in the Treatments page notes:
+                                            // this category is Longevity & Immunity, which
+                                            // may not be where hormone therapy actually lives
+    labs:     "https://www.altroapp.com/gfcxtremefit/c/comprehensive-health-panels",
+  },
+  // altroapp.com blocks iframe embedding (confirmed "refused to connect") — opens in a new tab instead
   FORTIFY_URL: "https://us.fullscript.com/s/gfcxtremefit/shop", // GFC Fortify: Fullscript storefront
   FORTIFY_EMBED: false,      // Fullscript sends X-Frame-Options: DENY (confirmed) — opens in a new tab instead
   SUPABASE_URL: "",          // client platform backend; empty = demo mode

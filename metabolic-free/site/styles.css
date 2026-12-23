@@ -38,6 +38,11 @@
   section.block { margin:40px 0; }
   h2 { font-size:clamp(22px,4vw,30px); line-height:1.2; margin:0 0 .5em; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:12px 0; }
+  /* Per-product link on a Treatments card. Deliberately quiet - a text link, not a
+     button - so the page keeps one loud CTA and four soft doors rather than five
+     competing buttons. */
+  .card-link { display:inline-block; margin-top:12px; color:var(--accent); font-weight:700; font-size:15px; text-decoration:none; }
+  .card-link:hover, .card-link:focus-visible { text-decoration:underline; outline:none; }
   .steps { counter-reset:step; list-style:none; padding:0; }
   .steps li { counter-increment:step; position:relative; padding:0 0 18px 44px; }
   .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:30px; height:30px; border-radius:50%; background:var(--accent); color:var(--accent-ink); font-weight:800; display:grid; place-items:center; }
