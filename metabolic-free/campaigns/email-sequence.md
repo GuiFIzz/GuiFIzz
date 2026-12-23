@@ -121,7 +121,7 @@ versus 8 days before.
 |---|---|---|---|
 | 1 | +14d | The part nobody posts about | Reframe to the long game. Twelve weeks is a photo. Arlyn Haas (1-year client). No ask. |
 | 2 | +14d | A 30-second test you can do right now | Pure value, zero pitch: the 30-second chair stand. Rebuilds goodwill after a sales sequence. |
-| 3 | +21d | What's changed since we last spoke | Real reason to re-open: human-filmed exercise library, free Lumen, GFC Lab live. First CTA of the sequence. |
+| 3 | +21d | What's changed since we last spoke | Real reason to re-open: human-filmed exercise library, free Lumen, GFC Wellness live. First CTA of the sequence. |
 | 4 | +21d | Was it the money or the timing? | The objection email. Asks for a **one-word reply**, not a booking — surfaces the real blocker and feeds product decisions. |
 | 5 | +30d | Still here when you're ready | Soft re-offer with no deadline, plus an explicit invitation to unsubscribe. Protects list quality. |
 
@@ -184,7 +184,7 @@ mis-tagged as launch-list members and as paying clients. No code deploy needed.
 
 **Any further automation needs a plan upgrade or another merge.**
 
-# GFC Labs / Best Supplements block
+# GFC Wellness / Best Supplements block
 
 Appended to **all 25 emails** across all five campaigns. Full-size body text, bold brand names,
 each half closing on a curiosity CTA rather than a description — it is a second offer, not a

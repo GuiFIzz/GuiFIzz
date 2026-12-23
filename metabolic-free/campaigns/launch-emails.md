@@ -27,7 +27,7 @@ Every email ends with the footer below. Sender: **Coach's name, GFC Xtreme**, se
 > So I built **Metabolic Flex**. It uses every tool we have:
 > - **Training that protects your muscle**, in an app built for you
 > - A **free Lumen device** ($249 value) that shows from your breath whether you're burning fat or carbs
-> - **GFC Lab:** licensed clinicians for GLP-1 medications, peptide therapy and hormone therapy, when they're right for you
+> - **GFC Wellness:** licensed clinicians for GLP-1 medications, peptide therapy and hormone therapy, when they're right for you
 > - **A 1:1 session with me every two weeks.** Discipline, accountability, consistency.
 >
 > Watch the 60-second video: {{video_link}}
@@ -81,7 +81,7 @@ Same body as Email 1.
 > risk of progressing substantially.
 >
 > The Metabolic Score checks the signs in 2 minutes. It's not a diagnosis, but it tells you whether it's time to
-> look closer (and GFC Lab can order the labs if you want real numbers): {{quiz_link}}
+> look closer (and GFC Wellness can order the labs if you want real numbers): {{quiz_link}}
 >
 > {{coach_name}}
 
@@ -95,7 +95,7 @@ Same body as Email 1.
 > - 1:1 session with me every two weeks
 > - Your training program and daily check-ins in the Metabolic Flex app
 > - **Free Lumen device** ($249 value) + 12 months of Lumen membership
-> - Access to GFC Lab (medical visits and medication are billed separately by our licensed partner)
+> - Access to GFC Wellness (medical visits and medication are billed separately by our licensed partner)
 >
 > **Phase 2 · Momentum: $299/month for 6 months** after your first 3, if you want to keep going.
 >

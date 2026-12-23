@@ -56,7 +56,7 @@ What we actually do before changing anything.
 
 - Metabolic Score — 2-minute self-assessment, screens the warning signs
 - Lumen baseline — a morning breath that shows fat vs. carb burn
-- Full blood panel ordered through GFC Lab
+- Full blood panel ordered through GFC Wellness
 
 **Pills:** `metabolic score` · `lumen baseline` · `blood panel`
 **Stat card:** `~80%` — *share of post-meal glucose taken up by skeletal muscle*
@@ -96,14 +96,14 @@ Nutrition as a measured input, not a diet.
 ### 04 · TEST — "Decisions from your numbers, not guesswork."
 Where coaching stops and medicine starts — and we are explicit about the line.
 
-- Licensed clinicians at GFC Lab review your panel
+- Licensed clinicians at GFC Wellness review your panel
 - GLP-1s, peptides, hormone therapy, supplementation — **only when appropriate, prescribed by them, not by your coach**
 - Training and protein built around the protocol from day one so what you lose is fat
 
 **Pills:** `GLP-1` · `peptides` · `hormones` · `supplements`
 **Stat card:** `25–40%` — *share of weight lost that can be lean mass without a strength plan*
 **Visual:** clinician reviewing blood panel on tablet, sample tubes foreground
-**VO:** *"Three: blood work. Our certified doctors and clinicians at GFC Lab read your panel and guide what you actually need — based on your numbers, not guesswork."*
+**VO:** *"Three: blood work. Our certified doctors and clinicians at GFC Wellness read your panel and guide what you actually need — based on your numbers, not guesswork."*
 
 **Lower-third title card (built in the edit, not generated):**
 
@@ -112,7 +112,7 @@ Where coaching stops and medicine starts — and we are explicit about the line.
 > *Lose fat without losing the muscle that runs your metabolism.*
 
 This is the name the offer carries everywhere — the home page evidence block, the Program
-page's What's included, the GFC Lab hero, the 7-Day Reset guide, and Hulk's knowledge base all
+page's What's included, the GFC Wellness hero, the 7-Day Reset guide, and Hulk's knowledge base all
 use the identical wording. Hold it on screen for the stat card beat. Supporting line, usable as
 an extra beat or as the paid-social caption: *"A science-driven approach: medication, hormones,
 a metabolic breath device, training and nutrition, coordinated by a coach who checks in with you
@@ -212,4 +212,4 @@ Three-pillar card over the sunrise walk, then logo:
 - [ ] Real screen captures of the PT Distinction client app and the Lumen app for the floating-UI plates
 - [ ] Decide 16:9 re-frame vs. separate 16:9 shoot for YouTube/site hero
 - [ ] Music bed — reference uses a restrained electronic pulse; match tempo to the slow push-ins
-- [ ] Confirm whether GFC Lab clinicians can be named/shown, or stay generic
+- [ ] Confirm whether GFC Wellness clinicians can be named/shown, or stay generic

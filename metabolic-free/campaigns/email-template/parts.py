@@ -52,7 +52,7 @@ def sign(note=""):
 def labs():
     return f'''<tr><td style="padding:26px 22px 24px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0A0A0A;border-radius:12px;"><tr><td style="padding:24px 20px;font-family:Helvetica,Arial,sans-serif;">
-<p style="margin:0 0 6px;font:800 11px/1 Helvetica,Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#F26B2A;">GFC Labs</p>
+<p style="margin:0 0 6px;font:800 11px/1 Helvetica,Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#F26B2A;">GFC Wellness</p>
 <p style="margin:0 0 8px;font:800 24px/1.15 Helvetica,Arial,sans-serif;color:#ffffff;letter-spacing:-.02em;">Want results faster?</p>
 <p style="margin:0 0 16px;font:400 16px/1.45 Helvetica,Arial,sans-serif;color:#a1a1aa;">Add the medical side.</p>
 <p style="margin:0 0 16px;font:700 16px/1.45 Helvetica,Arial,sans-serif;color:#F26B2A;">GLP-1 medications &middot; Peptides &middot; Hormone therapy</p>
